@@ -1,10 +1,10 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=35&duration=4000&pause=1000&color=00FF00&center=true&vCenter=true&random=false&width=600&lines=Hey+%F0%9F%91%8B%2C+I'm+Kaushal+Nandaniya;Software+Engineer;ML+%26+NLP+Developer;Competitive+Programmer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=35&duration=4000&pause=1000&color=00FF00&center=true&vCenter=true&random=false&width=620&lines=Hey+%F0%9F%91%8B%2C+I'm+Kaushal+Nandaniya;LLM+Inference+%26+Compilers;ML+%26+Systems+Engineering;Competitive+Programmer" alt="Typing SVG" />
 </h1>
 
 <p align="center">
   <a href="https://kaushalnandaniya.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00FF00?style=for-the-badge&logo=google-chrome&logoColor=black" /></a>
-  <a href="https://www.linkedin.com/in/kaushal-nandaniya-24a26a2ba"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/kaushalnandaniya"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://leetcode.com/u/kaushal_nandaniya/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="https://codeforces.com/profile/Kaushal_Nandaniya"><img src="https://img.shields.io/badge/Codeforces-1789C9?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
   <a href="https://www.kaggle.com/kaushalnandania"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
@@ -22,10 +22,11 @@
 
 ### 🧑‍💻 system.info()
 
-- 🎓 **B.Tech in Mathematics & Computing** @ **DA-IICT**
-- 🧠 Machine Learning, NLP, & Software Engineering
-- 🏆 **Expert @Kaggle** (Global Rank: 262) & **Pupil @Codeforces**
-- 🔬 Research on **Physical Rehabilitation Assessment** via Spikeformers & SNNs
+- 🎓 **B.Tech in Mathematics & Computing** @ **DA-IICT** (2023–2027)
+- 🧠 LLM inference, MLIR compilers, retrieval & low-level systems
+- 📦 Published [`dag-kv`](https://github.com/kaushalnandaniya/dag-kv) on PyPI (`v0.10.1`)
+- 🏆 **Global 2nd Place (982 teams)** & **Competition Expert @Kaggle** (Rank: 285) · **Pupil @Codeforces** (1248)
+- 🔬 First author on **SpikeSTA** (*Elsevier PRL*, Under Review) & **EcoSpike** (*Neurocomputing*, Submitted)
 - 🌐 [kaushalnandaniya.vercel.app](https://kaushalnandaniya.vercel.app)
 
 </td>
@@ -37,7 +38,7 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,tensorflow,sklearn,postgres,mysql,git,github,vscode,nextjs,prisma,redis,tailwind&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,rust,pytorch,tensorflow,sklearn,fastapi,nextjs,ts,postgres,redis,docker,git,github,vscode&theme=dark" />
 </p>
 
 ---
@@ -46,12 +47,15 @@
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| ⚡ [**Epsilon — HFT NanoEngine**](https://github.com/kaushalnandaniya/Epsilon) | Ultra-low latency NSE/BSE execution engine achieving 4.19ns tick-to-trade latency | C++20, SIMD |
-| 🦀 [**Titan — Lakehouse Engine**](https://github.com/kaushalnandaniya/Titan) | Vectorized, asynchronous SQL query engine with zero-copy Apache Arrow processing | Rust, Map-Reduce |
-| 💰 [**Derivatives Pricing & Risk Engine**](https://github.com/kaushalnandaniya/Quantitative-Derivatives-Pricing-Risk-Engine) | Quantitative pricing models (Black-Scholes, Monte Carlo) & Greeks | Python, NumPy, Next.js |
-| 🚌 [**TransitOps — Fleet Management**](https://github.com/kaushalnandaniya/Odoo_Hackathon_2026) | Role-based transport platform built for Odoo Hackathon 2026 | Next.js 15, Prisma, Supabase |
-| 🤖 [**Hackerrank Orchestrator**](https://github.com/kaushalnandaniya/HackerRank_Orchestrate) | Automated AI pipeline for insurance claim verification | Gemini 2.5 Flash, Python |
-| 📅 [**Campus Life OS**](https://github.com/kaushalnandaniya/Campus-Life-OS) | Intelligent dashboard for scheduling and syllabus extraction | Next.js, Postgres, AI |
+| 🧠 [**DAG-KV**](https://github.com/kaushalnandaniya/dag-kv) | Position-decoupled Graph KV cache (`pip install dag-kv`) with Query-Side Adjoint RoPE in Triton & zero-fork vLLM/SGLang plugins | PyTorch, Triton, vLLM, MCP |
+| 🔎 [**SpectraRAG-Agent**](https://github.com/kaushalnandaniya/SpectraRAG-Agent) | Cyclic LangGraph RAG framework & 520-query eval harness (`0.894` MRR@5, `-80%` tokens, `21/21` tests) | Python, LangGraph, FastAPI, Docker |
+| 🍎 [**SpecInfer**](https://github.com/kaushalnandaniya/Apple-Intelligence-Indic-Align) | On-device MLX alignment & inference pipeline (DPO + InfoNCE, MoE-LoRA, Medusa, H2O, 4-bit AWQ) | Apple MLX, DPO, AWQ |
+| ⚙️ [**MLIR-TensorOpt**](https://github.com/kaushalnandaniya/MLIR-TensorOpt) | LLVM/MLIR lowering pipeline with Attention Fusion (`1.37×`), loop tiling & FP8/BF16 drift checks | C++20, LLVM/MLIR, SIMD |
+| 🧭 [**Million-LLMs**](https://github.com/kaushalnandaniya/Million-LLMs) | Zero-inference query router across 150 LLMs on NIST TREC (`0.3990` nDCG@10 in `<15 ms`) | PyTorch, XGBRanker, BGE, Gemma-2B |
+| 🦀 [**Titan**](https://github.com/kaushalnandaniya/Titan) | Vectorized SQL query engine in Rust (`5M` rows in `27.48 ms`, `3.93×` across 8 threads) | Rust, Apache Arrow, mimalloc |
+| 🎙️ [**RozHisaab**](https://github.com/kaushalnandaniya/RozHisaab) | Voice-first daily doorstep ledger across 5 Indian languages with WhatsApp & UPI settlement | Next.js, Prisma, Indic NLP |
+| 📅 [**Campus Life OS**](https://github.com/kaushalnandaniya/Campus-Life-OS) | Academic inbox sync, Gemini task extraction & two-way Google Calendar scheduling | Next.js, Supabase, Groq, Gemini |
+| ⚡ [**Epsilon**](https://github.com/kaushalnandaniya/Epsilon) | Experimental C++20 order-book prototype fitting hot paths in L1 cache (`4.19 ns` on Apple M2) | C++20, SIMD, Bitmasks |
 
 ---
 

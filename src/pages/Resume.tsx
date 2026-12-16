@@ -13,10 +13,13 @@ const Resume = () => {
           <ArrowLeft className="w-4 h-4" />
           <span className="text-sm font-medium">Back to Portfolio</span>
         </Link>
+        <span className="hidden sm:inline text-sm font-medium text-foreground">
+          Kaushal Nandaniya — Resume
+        </span>
         <a
           href="/resume.pdf"
-          download
-          className="flex items-center gap-2 px-4 py-2 bg-primary text-primary-foreground text-sm font-semibold rounded-lg hover:opacity-90 transition-opacity"
+          download="Kaushal_Nandaniya_Resume.pdf"
+          className="btn-azure text-sm px-4 py-2 gap-2"
         >
           <Download className="w-4 h-4" />
           Download PDF
@@ -28,7 +31,7 @@ const Resume = () => {
         <iframe
           src="/resume.pdf"
           className="w-full h-[calc(100vh-65px)]"
-          title="Resume - Hitakshi Arora"
+          title="Resume - Kaushal Nandaniya"
         />
       </div>
     </div>

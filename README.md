@@ -1,18 +1,18 @@
 # Kaushal Nandaniya - Portfolio
 
-Welcome to my personal portfolio! I am an undergraduate specializing in Mathematics and Computing at DA-IICT, with a focus on Machine Learning, Coresets, and Transformers.
+Personal portfolio for Kaushal Nandaniya, a final-year B.Tech Mathematics & Computing student at DA-IICT working on LLM inference, MLIR compilers, agentic retrieval, spiking transformers, and low-level systems in Python, C++, and Rust.
 
-## Features
-- **Projects**: Highlights of my work in Quantitative Finance, AI Agents, and ML Research.
-- **Achievements**: My rankings in Kaggle, LeetCode, and competitive programming.
-- **Experience**: Details of my research internships and hands-on ML modeling.
+## Sections
+- **About & Experience**: Background at DA-IICT and summer research on SpikeSTA and EcoSpike.
+- **Publications**: Research manuscripts (*Pattern Recognition Letters*, *Neurocomputing*) and technical preprints (`DAG-KV`, `Million-LLMs`).
+- **Projects**: Filterable projects across LLM & AI Systems, Compilers & Systems, Full-Stack & Voice, and Quant & Earlier Work.
+- **Achievements & Resume**: Kaggle, Codeforces, LeetCode, JEE Mains, and `/resume` PDF viewer.
 
 ## Running Locally
 
-This project is built using React, Vite, and Tailwind CSS.
+Built with React, TypeScript, Vite, and Tailwind CSS.
 
-To run this locally on your machine:
-
-1. Clone the repository
-2. Install dependencies: `npm install`
-3. Run the development server: `npm run dev`
+```bash
+npm install
+npm run dev
+```
